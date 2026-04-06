@@ -1,0 +1,650 @@
+@font-face {
+    font-family: 'Cardo';
+    src: url('../fonts/Cardo-Regular.ttf');
+    font-weight: 400;
+}
+
+.navbar {
+    background: #1B3764 !important;
+
+    &__block {
+        >a {
+            width: 45px;
+            height: 45px;
+            color: black;
+            background: white;
+            border: none;
+            border-radius: none;
+        }
+    }
+
+    &__link {
+        >a {
+            text-decoration: none;
+            color: white;
+            transition: all .3s ease;
+
+            &:hover {
+                color: #FFCA42;
+            }
+        }
+    }
+
+    &__child{
+        @media (max-width: 1005px) {
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            align-items: center;
+        }
+    }
+
+    &__content{
+        @media (max-width: 1005px) {
+            flex-direction: column;
+        }
+    }
+
+    &__block2{
+        @media (max-width: 1005px) {
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+    }
+}
+
+.hero {
+    background: #1B3764;
+
+    &__block {
+
+        >h3 {
+            font-family: 'Cardo';
+        }
+
+        >h1 {
+            font-family: 'Cardo';
+        }
+
+        >p {
+            font-family: 'Cardo';
+            color: #B4C7E7;
+        }
+
+        @media (max-width: 1201px) {
+            text-align: center;
+            justify-content: center;
+            align-items: center;
+        }
+    }
+
+    &__btns {
+        @media (max-width: 470px) {
+            flex-direction: column;
+        }
+    }
+
+    &__block3 {
+        @media (max-width: 470px) {
+            flex-direction: column;
+        }
+    }
+
+    &__block2 {
+        >p {
+            @media (max-width: 470px) {
+                margin-left: 0px !important;
+            }
+        }
+    }
+
+    &__child {
+        width: 15px;
+        height: 15px;
+        background: #FFCA42;
+        border-radius: 50%;
+    }
+
+    &__content {
+        >h3 {
+            font-family: 'Cardo';
+        }
+    }
+
+    &__parent {
+        @media (max-width: 1201px) {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            align-items: center;
+        }
+
+        >img {
+            @media (max-width: 1201px) {
+                width: 100%;
+            }
+        }
+    }
+}
+
+.books {
+    &__title {
+        >hr {
+            width: 50px;
+            height: 3px;
+            color: #FFCA42;
+            background: #FFCA42;
+        }
+
+        >h1 {
+            font-family: 'Cardo';
+        }
+    }
+
+    &__text {
+        >h2 {
+            font-family: 'Cardo';
+        }
+    }
+
+    &__parent {
+        @media (max-width: 1401px) {
+            flex-direction: column !important;
+            justify-content: center;
+            align-items: center;
+        }
+    }
+
+    &__block {
+        @media (max-width: 1401px) {
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+    }
+
+    &__content {
+        >h3 {
+            font-family: 'Cardoz';
+        }
+    }
+}
+
+.about {
+    background: #F5F8FC;
+
+    &__block {
+        >h1 {
+            font-family: 'Cardo';
+        }
+
+        @media (max-width: 1201px) {
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        >p {
+            @media (max-width: 435px) {
+                font-size: 15px !important;
+            }
+        }
+    }
+
+    &__block2 {
+        >h1 {
+            font-family: 'Cardo';
+            font-size: 55px;
+        }
+    }
+
+    &__child {
+        >h2 {
+            font-family: 'Cardo';
+        }
+    }
+
+    &__content {
+        background: #1B3764;
+        width: 485px;
+
+        @media (max-width: 500px) {
+            width: 100%;
+        }
+
+        @media (max-width: 435px) {
+            flex-direction: column;
+        }
+
+        >img {
+            @media (max-width: 435px) {
+                width: 100%;
+            }
+        }
+    }
+
+    &__parent {
+        @media (max-width: 1201px) {
+            flex-direction: column;
+        }
+    }
+}
+
+.best {
+    &__title {
+        >hr {
+            width: 50px;
+            height: 3px;
+            color: #FFCA42;
+            background: #FFCA42;
+        }
+
+        >h1 {
+            font-family: 'Cardo';
+        }
+    }
+
+    &__block {
+        >h3 {
+            font-family: 'Cardo';
+        }
+    }
+
+    &__parent {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        place-items: center;
+        row-gap: 20px;
+    }
+}
+
+.healty {
+    background: #1B3764;
+
+    &__block {
+        >h1 {
+            font-family: 'Cardo';
+        }
+
+        >hr {
+            width: 50px;
+            height: 3px;
+            color: #FFCA42;
+        }
+    }
+
+    &__parent {
+        @media (max-width: 1201px) {
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        >img {
+            @media (max-width: 570px) {
+                width: 100%;
+            }
+        }
+    }
+
+    &__block {
+        >hr {
+            @media (max-width: 1201px) {
+                display: none;
+            }
+        }
+
+        >button {
+            @media (max-width: 1201px) {
+                width: 100%;
+            }
+        }
+    }
+}
+
+.learn {
+    &__child {
+
+        width: 300px;
+        height: 270px;
+        background: #F4F8FF;
+
+        >h3 {
+            font-family: 'Cardo';
+            font-size: 23px;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: #FFCA42;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        >p {
+            font-family: 'Cardo';
+        }
+
+        @media (max-width: 1401px) {
+            width: 100%;
+            height: 100%;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+    }
+
+    &__block {
+        @media (max-width: 1401px) {
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+    }
+
+    &__parent {
+        @media (max-width: 1401px) {
+            flex-direction: column !important;
+            justify-content: center;
+            align-items: center;
+        }
+
+        >img {
+            @media (max-width: 1401px) {
+                width: 100%;
+            }
+        }
+    }
+
+}
+
+.vision {
+    background: #F4F8FF;
+
+    &__block {
+        >h3 {
+            font-family: 'Cardo';
+        }
+
+        width: 635px;
+        height: 240px;
+        background: white;
+
+        @media (max-width: 365px) {
+            width: 100%;
+            height: 100%;
+        }
+    }
+
+    &__block2 {
+        >p {
+            @media (max-width: 470px) {
+                margin-left: 0px !important;
+            }
+        }
+    }
+
+    &__content {
+        >h3 {
+            font-family: 'Cardo';
+        }
+    }
+
+    &__btn {
+        >button {
+            @media (max-width: 450px) {
+                width: 100%;
+            }
+        }
+    }
+}
+
+.readers {
+    &__block {
+        >h2 {
+            font-family: 'Cardo';
+        }
+
+        >p {
+            width: 435px;
+
+            @media (max-width: 450px) {
+                width: 100%;
+            }
+        }
+
+        @media (max-width: 1365px) {
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+    }
+
+    &__block2 {
+        background: #1B3764;
+
+        >h3 {
+            font-family: 'Cardo';
+
+            @media (max-width: 340px) {
+                font-size: 18px;
+                text-align: center;
+            }
+        }
+
+
+        >p {
+            @media (max-width: 340px) {
+                text-align: center;
+            }
+        }
+    }
+
+    &__child {
+        >h2 {
+            font-family: 'Cardo';
+        }
+    }
+
+    &__block3 {
+        background: #1B3764;
+
+        >h3 {
+            font-family: 'Cardo';
+
+            @media (max-width: 340px) {
+                font-size: 18px;
+                text-align: center;
+            }
+        }
+
+        >p {
+            @media (max-width: 340px) {
+                text-align: center;
+            }
+        }
+
+        position: relative;
+        top: 140px;
+
+        @media (max-width: 1400px) {
+            top: 0;
+        }
+    }
+
+    &__parent {
+        @media (max-width: 1365px) {
+            flex-direction: column;
+        }
+    }
+
+    &__content {
+        @media (max-width: 1365px) {
+            justify-content: center;
+            align-items: center;
+        }
+    }
+
+    &__child2 {
+        @media (max-width: 325px) {
+            flex-direction: column;
+            text-align: center;
+            width: 100%;
+        }
+    }
+}
+
+.recource{
+
+    background: #F4F8FF;
+    &__child{
+        box-shadow: 0px 0px 13px 0px #00000012;
+        border-radius: 5px;
+        width: 420px;
+
+        @media (max-width: 440px) {
+            width: 100%;
+        }
+
+        @media (max-width: 415px) {
+            text-align: center;
+            
+        }
+
+        >h3{
+            font-family: 'Cardo';
+        }
+    }
+
+    &__block2{
+        >h3{
+            font-family: 'Cardo';
+        }
+    }
+
+    &__parent{
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+        gap: 20px;
+        place-items: center;
+
+        @media (max-width: 440px) {
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            padding-left: center;
+        }
+    }
+
+    &__block{
+        >img{
+            @media (max-width: 440px) {
+                width: 100%;
+            }
+        }
+    }
+}
+
+.uptade{
+    &__block{
+        background: #FFCA42;
+        height: 300px;
+        box-shadow: 0px 0px 19px 0px #0000002E;
+
+        @media (max-width: 400px) {
+            height: 100%;
+        }
+
+
+        >h1{
+            font-family: 'Cardo';
+
+            @media (max-width: 450px) {
+                width: 100%;
+                text-align: center;
+            }
+        }
+    }
+
+    &__form{
+        >input{
+            width: 650px;
+            height: 50px;
+            border: none;
+
+            @media (max-width: 1201px) {
+                width: 100%;
+            }
+        }
+
+        @media (max-width: 1201px) {
+            display: flex;
+        }
+
+        @media (max-width: 785px) {
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        >button{
+            @media (max-width: 785px) {
+                width: 100%;
+            }
+        }
+    }
+}
+
+.footer{
+    background: #1B3764;
+
+    &__icons{
+        >i{
+            width: 55px;
+            height: 55px;
+            border: 1px solid #FFCA42;
+        }
+    }
+
+    &__child{
+        >h3{
+            font-family: 'Cardo';
+        }
+    }
+
+    &__block2{
+        >h3{
+            font-family: 'Cardo';
+        }
+    }
+
+    &__block{
+        @media (max-width: 1225px) {
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+    }
+
+    &__content{
+        @media (max-width: 1225px) {
+            flex-direction: column;
+        }
+    }
+
+    &__block3{
+        @media (max-width: 1225px) {
+            text-align: center;
+            justify-content: center;
+            align-items: center;
+        }
+    }
+
+    &__child2{
+        @media (max-width: 410px) {
+            flex-direction: column;
+        }
+    }
+}
